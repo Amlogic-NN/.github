@@ -1,0 +1,138 @@
+name: "Model / Operator Support"
+description: "Request support for a new model or operator in Amlogic-NN."
+title: "[Model Support]: "
+labels: ["model-support"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Amlogic-NN!
+        Please provide detailed model or operator information to help us evaluate the support request.
+        Do not upload confidential models or sensitive data.
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "Request Type"
+      description: "Select the type of support you need."
+      options:
+        - "New Model Support"
+        - "New Operator Support"
+        - "Model Compatibility Issue"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Target Amlogic Platform"
+      description: "Select your target chip or platform."
+      options:
+        - "Not sure"
+        - "A311Y3"
+        - "C305X2/A123X"
+        - "C302X2"
+        - "S905X5/S905D5"
+        - "T968D4"
+        - "A311D2"
+        - "S928X"
+        - "C308L/C302X"
+        - "Other"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Amlogic-NPU-DDK Version"
+      placeholder: "e.g. DDK5.12.6.12"
+    validations:
+      required: false
+
+  - type: input
+    id: sdk_version
+    attributes:
+      label: "SDK / Toolchain Version"
+      placeholder: "Enter SDK or toolchain version"
+    validations:
+      required: false
+
+  - type: input
+    id: model_name
+    attributes:
+      label: "Model Name"
+      description: "Enter the model name if you are requesting model support."
+      placeholder: "e.g. YOLOv8, ResNet50"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: model_format
+    attributes:
+      label: "Model Format"
+      options:
+        - "ONNX"
+        - "TensorFlow"
+        - "TFLite"
+        - "PyTorch"
+        - "Other"
+    validations:
+      required: false
+
+  - type: input
+    id: framework_version
+    attributes:
+      label: "Framework / Opset Version"
+      description: "Enter the framework version or ONNX opset version if applicable."
+      placeholder: "e.g. ONNX opset 17, TensorFlow 2.x"
+    validations:
+      required: false
+
+  - type: input
+    id: operator_name
+    attributes:
+      label: "Operator Name"
+      description: "Fill in this field if you are requesting operator support."
+      placeholder: "e.g. GridSample, NonMaxSuppression"
+    validations:
+      required: false
+
+  - type: input
+    id: input_shape
+    attributes:
+      label: "Input Shape"
+      description: "Provide the model input shape or relevant operator input shapes."
+      placeholder: "e.g. 1x3x640x640"
+    validations:
+      required: false
+
+  - type: textarea
+    id: requirement
+    attributes:
+      label: "Support Requirement"
+      description: "Describe the model or operator support you need."
+      placeholder: |
+        1. What model or operator needs to be supported?
+        2. What is the expected behavior?
+        3. Are there any specific requirements or limitations?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Related Error Logs"
+      description: "Paste relevant conversion or runtime logs if available."
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional Information"
+      description: "Provide model links, operator specifications, screenshots, or other useful information."
+    validations:
+      required: false
