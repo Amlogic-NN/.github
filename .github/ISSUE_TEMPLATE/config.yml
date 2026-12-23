@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: "Amlogic-NN Discussions - Technical Questions"
+    url: https://github.com/orgs/Amlogic-NN/discussions
+    about: "Ask technical questions and get help from the community."
+
+  - name: "Amlogic-NN Documentation"
+    url: https://github.com/Amlogic-NN
+    about: "Browse Amlogic-NN repositories and documentation."
