@@ -1,0 +1,101 @@
+name: "Feature Request"
+description: "Suggest a new feature or improvement for Amlogic-NN."
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Amlogic-NN!
+        Please describe the feature you would like and the problem it solves.
+        Do not upload confidential models or sensitive data.
+
+  - type: dropdown
+    id: feature_category
+    attributes:
+      label: "Feature Category"
+      description: "Select the area related to your request."
+      options:
+        - "New Model Support"
+        - "New Operator Support"
+        - "Quantization"
+        - "Model Conversion"
+        - "Compilation"
+        - "Runtime Inference"
+        - "Performance Optimization"
+        - "Developer Tools"
+        - "Documentation"
+        - "Other"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Target Amlogic Platform"
+      description: "Select your target chip or platform."
+      options:
+        - "Not sure"
+        - "A311Y3"
+        - "C305X2/A123X"
+        - "C302X2"
+        - "S905X5/S905D5"
+        - "T968D4"
+        - "A311D2"
+        - "S928X"
+        - "C308L/C302X"
+        - "Other"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "Amlogic-NPU-DDK Version"
+      placeholder: "e.g. DDK5.12.6.12"
+    validations:
+      required: false
+
+  - type: input
+    id: sdk_version
+    attributes:
+      label: "SDK / Toolchain Version"
+      placeholder: "Enter SDK or toolchain version"
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or Motivation"
+      description: "What problem are you trying to solve?"
+      placeholder: "Describe the limitation or current difficulty..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed Solution"
+      description: "Describe the feature or improvement you would like."
+      placeholder: "Describe your expected behavior or proposed solution..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "Use Case"
+      description: "Describe your application scenario and expected benefits."
+      placeholder: "Explain how this feature would be used..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: "Additional Information"
+      description: "Related models, references, screenshots, or other useful information."
+    validations:
+      required: false
